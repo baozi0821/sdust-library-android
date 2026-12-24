@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "changelog": "可以打开平面图了。804 室支持本地查看，其他阅览室加载失败时可手动重试。\n减少重复请求，优化服务恢复提醒。",
-  "downloadUrl": "https://github.com/baozi0821/sdust-library-android/releases/download/v1.0.6/sdust-library-v1.0.6.apk",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "changelog": "1. 新增阅览室平面布局图（支持折叠收起、全屏双指缩放、拖动与 90° 旋转查看）\n2. 修复息屏后台监测中断问题（新增 WakeLock + WifiLock + 一键允许后台运行引导）\n3. 优化首页服务器状态提示，合并为更清爽的单卡片样式\n4. 支持远程检查更新与应用内一键覆盖升级",
+  "downloadUrl": "https://github.com/baozi0821/sdust-library-android/releases/download/v1.0.5/sdust-library-v1.0.5.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/baozi0821/sdust-library-android/releases/download/v1.0.6/sdust-library-v1.0.6.apk",
-    "https://ghfast.top/https://github.com/baozi0821/sdust-library-android/releases/download/v1.0.6/sdust-library-v1.0.6.apk"
+    "https://gh-proxy.com/https://github.com/baozi0821/sdust-library-android/releases/download/v1.0.5/sdust-library-v1.0.5.apk",
+    "https://ghfast.top/https://github.com/baozi0821/sdust-library-android/releases/download/v1.0.5/sdust-library-v1.0.5.apk"
   ],
   "force": false,
   "notice": {
